@@ -1721,7 +1721,7 @@ text-center
                                                 11
                                             </p>
 
-                                            <h3 className="mt-2 text-white text-2xl font-semibold">
+                                            <h3 className="mt-2 text-white text-xl font-semibold">
                                                 COMCLARK ADMIN WEBSITE
                                             </h3>
 
@@ -1915,6 +1915,8 @@ text-center
                         </motion.div>
 
                     </motion.div>
+
+
 
                     {/* PROJECT 13 */}
                     <motion.div
@@ -2189,6 +2191,258 @@ text-center
 
                     </motion.div>
 
+
+                    {/* PROJECT 15*/}
+                    <motion.div
+                        variants={{
+                            hidden: {
+                                opacity: 0,
+                                y: 80,
+                                scale: 0.92,
+                                filter: "blur(12px)",
+                            },
+                            show: {
+                                opacity: 1,
+                                y: 0,
+                                scale: 1,
+                                filter: "blur(0px)",
+                                transition: {
+                                    duration: 0.7,
+                                    ease: [0.22, 1, 0.36, 1],
+                                },
+                            },
+                        }}
+                        whileHover={{ y: -8 }}
+                        className="group relative overflow-hidden rounded-[28px] border border-red-400 bg-black drop-shadow-2xl"
+                    >
+
+                        {/* RED GLOW */}
+                        <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(239,68,68,.15),transparent_70%)] z-[1]" />
+
+                        {/* SLIDER */}
+                        <motion.div
+                            initial={{ y: "0%" }}
+                            whileHover={{ y: "-270px" }}
+                            transition={{
+                                duration: 0.65,
+                                ease: [0.22, 1, 0.36, 1],
+                            }}
+                            className="absolute inset-0 z-20"
+                        >
+
+                            {/* ================= CONTENT ================= */}
+                            <div className="h-[270px] bg-black/90 backdrop-blur-xl border-t border-red-500/20 p-6 flex flex-col justify-between">
+
+                                {/* HEADER */}
+                                <div>
+
+                                    <div className="flex items-start justify-between">
+
+                                        <div>
+
+                                            <p className="text-red-500 text-sm">
+                                                15
+                                            </p>
+
+                                            <h3 className="mt-2 text-white text-xl font-semibold">
+                                                TROPICAL GET AWAY AD WEBSITE
+                                            </h3>
+
+                                            <p className="text-zinc-400">
+                                                UI/UX Design, Frontend Development
+                                            </p>
+
+                                        </div>
+
+                                        <motion.div
+                                            whileHover={{
+                                                rotate: -45,
+                                                scale: 1.1,
+                                            }}
+                                            className="w-11 h-11 rounded-full border border-red-500/30 bg-black/60 flex items-center justify-center text-red-400"
+                                        >
+                                            ↗
+                                        </motion.div>
+
+                                    </div>
+
+                                </div>
+
+                                {/* DETAILS */}
+                                <div className="space-y-5">
+
+                                    <p className="text-zinc-300 leading-8 text-sm">
+                                        A modern Tropical vacation website to promote a limited promo to Margaritaville Island exclusively for the existing customers, showcasting the resort and ammenities itself.
+                                    </p>
+
+                                    <div className="flex flex-wrap gap-2 mt-[-10]">
+
+                                        <span className="px-3 py-2 rounded-full border border-red-500/20 bg-red-950/30 text-red-300 text-xs">
+                                            UI/UX Design
+                                        </span>
+                                        <span className="px-3 py-2 rounded-full border border-red-500/20 bg-red-950/30 text-red-300 text-xs">
+                                            Fontend Web Development
+                                        </span>
+
+
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+
+                            <div className="relative h-[270px] flex items-center justify-center overflow-hidden bg-gradient-to-b from-black via-[#160202] to-[#8b0c0c]">
+
+                                <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(239,68,68,.18),transparent_70%)]" />
+
+                                <img
+                                    src="/img/tropical.png"
+                                    alt=""
+
+                                    className="relative z-10 h-[350px] mt-4 w-auto object-contain"
+                                />
+
+
+                            </div>
+
+                        </motion.div>
+
+                    </motion.div>
+
+                    {/* PROJECT 16 */}
+                    <motion.div
+                        variants={{
+                            hidden: {
+                                opacity: 0,
+                                y: 80,
+                                scale: 0.92,
+                                filter: "blur(12px)",
+                            },
+                            show: {
+                                opacity: 1,
+                                y: 0,
+                                scale: 1,
+                                filter: "blur(0px)",
+                                transition: {
+                                    duration: 0.7,
+                                    ease: [0.22, 1, 0.36, 1],
+                                },
+                            },
+                        }}
+                        whileHover={{ y: -8 }}
+                        className="group relative overflow-hidden rounded-[28px] border border-red-400 bg-black drop-shadow-2xl"
+                    >
+
+
+                        <div className="flex h-[300px] w-full items-center justify-center">
+
+                            <img
+                                src="/img/dict.png"
+                                alt="ComClark Admin Website"
+                                className="h-auto max-h-full object-contain group-hover:scale-110 duration-700"
+                            />
+
+                        </div>
+
+
+                        <div className="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent" />
+
+                        <motion.div
+                            initial={{
+                                height: "110px",
+                            }}
+                            whileHover={{
+                                height: "100%",
+                            }}
+                            transition={{
+                                duration: 0.6,
+                                ease: [0.22, 1, 0.36, 1],
+                            }}
+                            className="absolute bottom-0 left-0 right-0 overflow-hidden bg-black/90 backdrop-blur-xl border-t border-red-500/20"
+                        >
+
+                            <div className="flex h-full flex-col justify-between p-6">
+
+                                {/* HEADER */}
+                                <div>
+
+                                    <div className="flex items-start justify-between">
+
+                                        <div>
+
+                                            <p className="text-red-500 text-sm">
+                                                16
+                                            </p>
+
+                                            <h3 className="mt-2 text-white text-xl font-semibold">
+                                                FLIGHT RESERVATION SYSTEM
+                                            </h3>
+
+                                            <p className="text-zinc-400">
+                                                UI/UX Design, Web Development
+                                            </p>
+
+                                        </div>
+
+                                        <motion.div
+                                            whileHover={{
+                                                rotate: -45,
+                                                scale: 1.1,
+                                            }}
+                                            className="w-11 h-11 rounded-full border border-red-500/30 bg-black/60 flex items-center justify-center text-red-400"
+                                        >
+                                            ↗
+                                        </motion.div>
+
+                                    </div>
+
+                                </div>
+
+                                {/* EXPANDED CONTENT */}
+                                <motion.div
+                                    initial={{
+                                        opacity: 0,
+                                        y: 40,
+                                    }}
+                                    whileHover={{
+                                        opacity: 1,
+                                        y: 0,
+                                    }}
+                                    transition={{
+                                        delay: 0.15,
+                                        duration: 0.4,
+                                    }}
+                                    className="space-y-6"
+                                >
+
+                                    <p className="text-zinc-300 leading-8 text-xs">
+                                        Designed and developed a FLIGHT RESERVATION SYSTEM for 4th year aviation information technology students.
+                                    </p>
+
+                                    <div className="flex flex-wrap gap-3 mt-[-10]">
+
+
+                                        <span className="px-4 py-2 rounded-full border border-red-500/20 bg-red-950/40 text-red-300 text-sm">
+                                            UI/UX
+                                        </span>
+
+                                        <span className="px-4 py-2 rounded-full border border-red-500/20 bg-red-950/40 text-red-300 text-sm">
+                                            WEB DEVELOPMENT
+                                        </span>
+
+
+
+                                    </div>
+
+                                </motion.div>
+
+                            </div>
+
+                        </motion.div>
+
+                    </motion.div>
                 </motion.section>
 
                 {/* CTA */}

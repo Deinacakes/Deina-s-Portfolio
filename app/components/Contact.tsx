@@ -431,8 +431,11 @@ export default function Contact() {
                     className="
         flex
         flex-col
-        lg:flex-row
+        md:flex-row
         gap-4
+        min-h-[250px]
+        md:min-h-[320px]
+        flex-1
     "
                 >
 
