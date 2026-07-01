@@ -388,18 +388,17 @@ text-center
                                     <div className="flex items-start justify-between">
 
                                         <div>
+                        <p className="text-red-500 text-xs sm:text-sm">
+                            01
+                        </p>
 
-                                            <p className="text-red-500 text-sm">
-                                                01
-                                            </p>
+                        <h3 className="mt-2 text-xl sm:text-2xl md:text-xl lg:text-2xl font-semibold text-white">
+                            COMCLARK WEBSITE
+                        </h3>
 
-                                            <h3 className="mt-2 text-white text-2xl font-semibold">
-                                                COMCLARK WEBSITE
-                                            </h3>
-
-                                            <p className=" text-zinc-400">
-                                                Brand Identity, UI/UX, Web Development
-                                            </p>
+                        <p className="text-xs sm:text-sm lg:text-base text-zinc-400">
+                            Brand Identity, UI/UX, Web Development
+                        </p>
 
                                         </div>
 
@@ -453,9 +452,7 @@ text-center
 
                                     </div>
 
-                                    <button className="w-fit px-6 py-3 rounded-xl bg-gradient-to-r from-[#8b0c0c] to-[#ef4444] text-white">
-                                        View Project →
-                                    </button>
+
 
                                 </motion.div>
 
@@ -521,7 +518,7 @@ text-center
                                                 02
                                             </p>
 
-                                            <h3 className="mt-2 text-white text-2xl font-semibold">
+                                            <h3 className="mt-2 text-xl sm:text-2xl md:text-xl lg:text-2xl font-semibold text-white">
                                                 WAVEX (STARLINKL)
                                             </h3>
 
@@ -581,9 +578,6 @@ text-center
 
                                     </div>
 
-                                    <button className="w-fit px-6 py-3 rounded-xl bg-gradient-to-r from-[#8b0c0c] to-[#ef4444] text-white">
-                                        View Project →
-                                    </button>
 
                                 </motion.div>
 
@@ -654,7 +648,7 @@ text-center
                                                 03
                                             </p>
 
-                                            <h3 className="mt-2 text-white text-2xl font-semibold">
+                                            <h3 className="mt-2 text-xl sm:text-2xl md:text-xl lg:text-2xl font-semibold text-white">
                                                 CAREERS WEBSITE
                                             </h3>
 
@@ -780,7 +774,7 @@ text-center
                                                 04
                                             </p>
 
-                                            <h3 className="mt-2 text-white text-2xl font-semibold">
+                                            <h3 className="mt-2 text-xl sm:text-2xl md:text-xl lg:text-2xl font-semibold text-white">
                                                 SITE VERIFICATION APP
                                             </h3>
 
@@ -914,7 +908,7 @@ text-center
                             },
                         }}
                         whileHover={{ y: -8 }}
-                        className="group relative overflow-hidden rounded-[28px] border border-red-400 bg-black drop-shadow-2xl"
+                        className="group relative overflow-hidden rounded-[28px] border border-red-400 bg-linear-to-b from-black to-red-600 drop-shadow-2xl"
                     >
 
                         {/* BACKGROUND GLOW */}
@@ -959,10 +953,8 @@ text-center
                                                 05
                                             </p>
 
-                                            <h3 className="mt-2 text-white text-md font-semibold">
-                                                BUREAU OF IMMIGRATION
-
-                                                E-SERVICES
+                                            <h3 className="mt-2 text-xl sm:text-2xl md:text-xl lg:text-2xl font-semibold text-white">
+                                                BI E-SERVICES
                                             </h3>
 
                                             <p className="text-zinc-400">
@@ -1058,7 +1050,7 @@ text-center
                             },
                         }}
                         whileHover={{ y: -8 }}
-                        className="group relative overflow-hidden rounded-[28px] border border-red-400 bg-black drop-shadow-2xl"
+                        className="group relative overflow-hidden rounded-[28px] border border-red-400 bg-linear-to-b from-black to-red-600 drop-shadow-2xl"
                     >
                         {/* BACKGROUND GLOW */}
                         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(239,68,68,.25),transparent_55%)]" />
@@ -1102,8 +1094,8 @@ text-center
                                                 06
                                             </p>
 
-                                            <h3 className="mt-2 text-white text-xl font-semibold">
-                                                BUREAU OF IMMIGRATION PORTAL
+                                            <h3 className="mt-2 text-xl sm:text-2xl md:text-xl lg:text-2xl font-semibold text-white">
+                                                BI PORTAL
                                             </h3>
 
                                             <p className="text-zinc-400">
@@ -1192,7 +1184,7 @@ text-center
                             },
                         }}
                         whileHover={{ y: -8 }}
-                        className="group relative overflow-hidden rounded-[28px] border border-red-400 bg-black drop-shadow-2xl"
+                        className="group relative overflow-hidden rounded-[28px] border border-red-400 bg-linear-to-b from-black to-red-600 drop-shadow-2xl"
                     >
 
                         {/* RED GLOW */}
@@ -1223,7 +1215,7 @@ text-center
                                                 07
                                             </p>
 
-                                            <h3 className="mt-2 text-white text-2xl font-semibold">
+                                           <h3 className="mt-2 text-xl sm:text-2xl md:text-xl lg:text-2xl font-semibold text-white">
                                                 LUGGAGE MONITORING APP
                                             </h3>
 
@@ -1350,7 +1342,7 @@ text-center
                                                 08
                                             </p>
 
-                                            <h3 className="mt-2 text-white text-2xl font-semibold">
+                                            <h3 className="mt-2 text-xl sm:text-2xl md:text-xl lg:text-2xl font-semibold text-white">
                                                 VSAT MONITORING SITE
                                             </h3>
 
@@ -1438,7 +1430,7 @@ text-center
                             },
                         }}
                         whileHover={{ y: -8 }}
-                        className="group relative overflow-hidden rounded-[28px] border border-red-400 bg-black drop-shadow-2xl"
+                        className="group relative overflow-hidden rounded-[28px] border border-red-400 bg-linear-to-b from-black to-red-600 drop-shadow-2xl"
                     >
 
                         <img
@@ -1476,7 +1468,7 @@ text-center
                                                 09
                                             </p>
 
-                                            <h3 className="mt-2 text-white text-2xl font-semibold">
+                                            <h3 className="mt-2 text-xl sm:text-2xl md:text-xl lg:text-2xl font-semibold text-white">
                                                 Anne's Kitchen
                                             </h3>
 
@@ -1560,7 +1552,7 @@ text-center
                             },
                         }}
                         whileHover={{ y: -8 }}
-                        className="group relative overflow-hidden rounded-[28px] border border-red-400 bg-black drop-shadow-2xl"
+                        className="group relative overflow-hidden rounded-[28px] border border-red-400 bg-linear-to-b from-black to-red-600 drop-shadow-2xl"
                     >
 
                         <img
@@ -1598,7 +1590,7 @@ text-center
                                                 10
                                             </p>
 
-                                            <h3 className="mt-2 text-white text-2xl font-semibold">
+                                           <h3 className="mt-2 text-xl sm:text-2xl md:text-xl lg:text-2xl font-semibold text-white">
                                                 WAKITO'S PIZZA
                                             </h3>
 
@@ -1683,7 +1675,7 @@ text-center
                             },
                         }}
                         whileHover={{ y: -8 }}
-                        className="group relative overflow-hidden rounded-[28px] border border-red-400 bg-black drop-shadow-2xl"
+                        className="group relative overflow-hidden rounded-[28px] border border-red-400 bg-linear-to-b from-black to-red-600 drop-shadow-2xl"
                     >
 
                         <img
@@ -1721,7 +1713,7 @@ text-center
                                                 11
                                             </p>
 
-                                            <h3 className="mt-2 text-white text-xl font-semibold">
+                                            <h3 className="mt-2 text-xl sm:text-2xl md:text-xl lg:text-2xl font-semibold text-white">
                                                 COMCLARK ADMIN WEBSITE
                                             </h3>
 
@@ -1846,7 +1838,7 @@ text-center
                                                 12
                                             </p>
 
-                                            <h3 className="mt-2 text-white text-2xl font-semibold">
+                                            <h3 className="mt-2 text-xl sm:text-2xl md:text-xl lg:text-2xl font-semibold text-white">
                                                 PRESIDENTIAL ACTION CENTER SYSTEM
                                             </h3>
 
@@ -1939,7 +1931,7 @@ text-center
                             },
                         }}
                         whileHover={{ y: -8 }}
-                        className="group relative overflow-hidden rounded-[28px] border border-red-400 bg-black drop-shadow-2xl"
+                        className="group relative overflow-hidden rounded-[28px] border border-red-400 bg-linear-to-b from-black to-red-600 drop-shadow-2xl"
                     >
 
 
@@ -1983,7 +1975,7 @@ text-center
                                                 13
                                             </p>
 
-                                            <h3 className="mt-2 text-white text-2xl font-semibold">
+                                            <h3 className="mt-2 text-xl sm:text-2xl md:text-xl lg:text-2xl font-semibold text-white">
                                                 DICT FREE WIFI PORTAL
                                             </h3>
 
@@ -2073,7 +2065,7 @@ text-center
                             },
                         }}
                         whileHover={{ y: -8 }}
-                        className="group relative overflow-hidden rounded-[28px] border border-red-400 bg-black drop-shadow-2xl"
+                        className="group relative overflow-hidden rounded-[28px] border border-red-400 bg-linear-to-b from-black to-red-600 drop-shadow-2xl"
                     >
 
 
@@ -2117,8 +2109,8 @@ text-center
                                                 14
                                             </p>
 
-                                            <h3 className="mt-2 text-white text-xl font-semibold">
-                                                BUREAU OF IMMIGRATION APP
+                                            <h3 className="mt-2 text-xl sm:text-2xl md:text-xl lg:text-2xl font-semibold text-white">
+                                                BI MOBILE APPLICATION
                                             </h3>
 
                                             <p className="text-zinc-400">
@@ -2244,7 +2236,7 @@ text-center
                                                 15
                                             </p>
 
-                                            <h3 className="mt-2 text-white text-xl font-semibold">
+                                            <h3 className="mt-2 text-xl sm:text-2xl md:text-xl lg:text-2xl font-semibold text-white">
                                                 TROPICAL GET AWAY AD WEBSITE
                                             </h3>
 
@@ -2311,6 +2303,8 @@ text-center
 
                     </motion.div>
 
+
+
                     {/* PROJECT 16 */}
                     <motion.div
                         variants={{
@@ -2332,14 +2326,14 @@ text-center
                             },
                         }}
                         whileHover={{ y: -8 }}
-                        className="group relative overflow-hidden rounded-[28px] border border-red-400 bg-black drop-shadow-2xl"
+                        className="group relative overflow-hidden rounded-[28px] border border-red-400 bg-linear-to-b from-black to-red-600 drop-shadow-2xl"
                     >
 
 
                         <div className="flex h-[300px] w-full items-center justify-center">
 
                             <img
-                                src="/img/dict.png"
+                                src="/img/ecourt.png"
                                 alt="ComClark Admin Website"
                                 className="h-auto max-h-full object-contain group-hover:scale-110 duration-700"
                             />
@@ -2376,12 +2370,12 @@ text-center
                                                 16
                                             </p>
 
-                                            <h3 className="mt-2 text-white text-xl font-semibold">
-                                                FLIGHT RESERVATION SYSTEM
+                                            <h3 className="mt-2 text-xl sm:text-2xl md:text-xl lg:text-2xl font-semibold text-white">
+                                               SUPREME COURT E-COURT
                                             </h3>
 
                                             <p className="text-zinc-400">
-                                                UI/UX Design, Web Development
+                                                Conceptualization, System Design
                                             </p>
 
                                         </div>
@@ -2418,18 +2412,18 @@ text-center
                                 >
 
                                     <p className="text-zinc-300 leading-8 text-xs">
-                                        Designed and developed a FLIGHT RESERVATION SYSTEM for 4th year aviation information technology students.
+                                        Conceptualized, designed, and developed a system deployed in Davao City that contributed to the development of the Supreme Court's E-Court System, including system workflows, user interfaces, and functional modules.
                                     </p>
 
                                     <div className="flex flex-wrap gap-3 mt-[-10]">
 
 
                                         <span className="px-4 py-2 rounded-full border border-red-500/20 bg-red-950/40 text-red-300 text-sm">
-                                            UI/UX
+                                            Conceptualization 
                                         </span>
 
                                         <span className="px-4 py-2 rounded-full border border-red-500/20 bg-red-950/40 text-red-300 text-sm">
-                                            WEB DEVELOPMENT
+                                            System Design
                                         </span>
 
 
